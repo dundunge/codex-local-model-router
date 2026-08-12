@@ -1,5 +1,7 @@
 # Codex Local Model Router
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 Use Codex as the familiar main interface while explicit Luna-low Bridge Agents call locally configured Grok, DeepSeek, Gemini, and Opus workers through an auditable project Router.
 
 ```text
@@ -57,10 +59,10 @@ python scripts/manage.py verify --json
 Add the repository as a Git-backed plugin marketplace:
 
 ```powershell
-codex plugin marketplace add dundunge/codex-local-model-router@main
+codex plugin marketplace add dundunge/codex-local-model-router@v0.1.0
 ```
 
-Then open `/plugins` in Codex and install whichever entries you want: `local-grok`, `local-deepseek`, `local-gemini`, `local-opus`, and/or `model-roundtable`. Start a new Codex task after installing or upgrading so the new Skills and Custom Agents are loaded. After a tagged release exists, pin the marketplace to that tag instead of `main`.
+Then open `/plugins` in Codex and install whichever entries you want: `local-grok`, `local-deepseek`, `local-gemini`, `local-opus`, and/or `model-roundtable`. Start a new Codex task after installing or upgrading so the new Skills and Custom Agents are loaded. Use `@main` instead of a release tag only when you intentionally want the latest unreleased changes.
 
 For development from a local checkout:
 
