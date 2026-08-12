@@ -1,0 +1,21 @@
+{
+  "name": "model-roundtable",
+  "version": "0.1.0",
+  "description": "Auditable multi-model roundtable chaired by the current Codex parent model.",
+  "author": { "name": "dundunge", "url": "https://github.com/dundunge" },
+  "homepage": "https://github.com/dundunge/codex-local-model-router",
+  "repository": "https://github.com/dundunge/codex-local-model-router",
+  "license": "MIT",
+  "keywords": ["codex", "roundtable", "multi-agent", "model-router"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Model Roundtable",
+    "shortDescription": "Audited parallel external model council",
+    "longDescription": "Create one shared frozen task, independent participant packets, parallel Luna-low Bridge calls, validated candidate results, and a final synthesis by the current Codex parent model. Writes Router evidence locally and may send packet content to multiple external providers.",
+    "developerName": "dundunge",
+    "category": "Developer Tools",
+    "capabilities": ["Multi-agent", "Read", "Write", "Network"],
+    "websiteURL": "https://github.com/dundunge/codex-local-model-router",
+    "defaultPrompt": ["Use $model-roundtable to compare this across my configured external model profiles."]
+  }
+}

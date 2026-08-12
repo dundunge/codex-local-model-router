@@ -1,0 +1,21 @@
+{
+  "name": "local-deepseek",
+  "version": "0.1.0",
+  "description": "Explicit DeepSeek routing through a Luna-low bridge and an audited project Router.",
+  "author": { "name": "dundunge", "url": "https://github.com/dundunge" },
+  "homepage": "https://github.com/dundunge/codex-local-model-router",
+  "repository": "https://github.com/dundunge/codex-local-model-router",
+  "license": "MIT",
+  "keywords": ["codex", "deepseek", "multi-agent", "model-router"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "DeepSeek",
+    "shortDescription": "Audited DeepSeek routing through Multi-agent",
+    "longDescription": "Send one frozen project task through a Luna-low bridge and audited Router to a configured DeepSeek OpenAI-compatible API. The parent Codex model remains in control. The plugin writes Router evidence locally and may send packet content to DeepSeek.",
+    "developerName": "dundunge",
+    "category": "Developer Tools",
+    "capabilities": ["Multi-agent", "Read", "Write", "Network"],
+    "websiteURL": "https://github.com/dundunge/codex-local-model-router",
+    "defaultPrompt": ["Use $ask-deepseek to send this task to the configured DeepSeek profile."]
+  }
+}

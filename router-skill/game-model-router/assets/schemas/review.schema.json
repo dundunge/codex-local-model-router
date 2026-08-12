@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "task_id", "reviewer", "artifact_sha256", "dimensions", "verdict", "issues"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "task_id": {"type": "string"},
+    "reviewer": {"type": "string"},
+    "artifact_sha256": {"type": "string"},
+    "dimensions": {"type": "array", "items": {"type": "string"}},
+    "verdict": {"enum": ["pass", "fix", "block"]},
+    "issues": {"type": "array", "items": {"type": "object", "required": ["severity", "blocking", "evidence", "suggested_fix"], "properties": {"severity": {"enum": ["critical", "high", "medium", "low"]}, "blocking": {"type": "boolean"}, "evidence": {"type": "string"}, "suggested_fix": {"type": "string"}, "dimension": {"type": "string"}}, "additionalProperties": false}}
+  }
+}

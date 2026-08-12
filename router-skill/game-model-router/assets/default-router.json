@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "profiles": {},
+  "routes": {},
+  "limits": {"default_character_budget": 120000, "max_character_budget": 500000}
+}

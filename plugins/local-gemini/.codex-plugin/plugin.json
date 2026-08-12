@@ -1,0 +1,21 @@
+{
+  "name": "local-gemini",
+  "version": "0.1.0",
+  "description": "Explicit Gemini routing through a Luna-low bridge, audited Router, and Antigravity CLI.",
+  "author": { "name": "dundunge", "url": "https://github.com/dundunge" },
+  "homepage": "https://github.com/dundunge/codex-local-model-router",
+  "repository": "https://github.com/dundunge/codex-local-model-router",
+  "license": "MIT",
+  "keywords": ["codex", "gemini", "antigravity", "multi-agent"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Gemini",
+    "shortDescription": "Audited Gemini routing through Multi-agent",
+    "longDescription": "Send one frozen project task through a Luna-low bridge, audited Router, and configured Antigravity CLI Gemini profile. The plugin writes Router evidence locally and may send packet content to the external model.",
+    "developerName": "dundunge",
+    "category": "Developer Tools",
+    "capabilities": ["Multi-agent", "Read", "Write", "Network"],
+    "websiteURL": "https://github.com/dundunge/codex-local-model-router",
+    "defaultPrompt": ["Use $ask-gemini to send this task to the configured Gemini profile."]
+  }
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ask Gemini"
+  short_description: "Send one audited task to Gemini through Antigravity"
+  default_prompt: "Use $ask-gemini to send this task to my Antigravity Gemini model."
+
+policy:
+  allow_implicit_invocation: false

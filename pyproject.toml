@@ -1,0 +1,10 @@
+[project]
+name = "codex-local-model-router"
+version = "0.1.0"
+description = "Auditable local multi-model routing for Codex"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "dundunge" }]
+
+[tool.unittest]
+start-directory = "tests"

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Model Roundtable"
+  short_description: "Run an audited four-model roundtable in parallel"
+  default_prompt: "Use $model-roundtable to convene Grok, Opus, Gemini, and DeepSeek on this question."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ask DeepSeek"
+  short_description: "Send one audited task to the DeepSeek API"
+  default_prompt: "Use $ask-deepseek to send this task to my DeepSeek model."
+
+policy:
+  allow_implicit_invocation: false

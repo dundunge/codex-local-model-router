@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Multi-agent Router"
+  short_description: "Route game tasks through audited model workers"
+  default_prompt: "Use $game-model-router to freeze, route, and delegate this game task to audited model workers."

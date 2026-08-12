@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "task_id", "packet_sha256", "provider", "model", "profile", "versions", "status", "summary", "artifacts", "issues", "assumptions", "source_refs"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "task_id": {"type": "string"},
+    "packet_sha256": {"type": "string"},
+    "provider": {"type": "string"},
+    "model": {"type": "string"},
+    "profile": {"type": "string"},
+    "versions": {"type": "object"},
+    "status": {"enum": ["completed", "needs_revision", "blocked"]},
+    "summary": {"type": "string"},
+    "artifacts": {"type": "array", "items": {"type": "object", "required": ["path", "sha256"], "properties": {"path": {"type": "string"}, "sha256": {"type": "string"}}, "additionalProperties": false}},
+    "issues": {"type": "array", "items": {"type": "string"}},
+    "assumptions": {"type": "array", "items": {"type": "string"}},
+    "source_refs": {"type": "array", "items": {"type": "string"}}
+  }
+}
